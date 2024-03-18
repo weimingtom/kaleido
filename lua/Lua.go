@@ -1,3 +1,9 @@
+//
+// ** $Id: lua.h,v 1.218.1.5 2008/08/06 13:30:12 roberto Exp $
+// ** Lua - An Extensible Extension Language
+// ** Lua.org, PUC-Rio, Brazil (http://www.lua.org)
+// ** See Copyright Notice at the end of this file
+// 
 package Lua
 
 const LUA_VERSION = "Lua 5.1"
@@ -6,20 +12,9 @@ const LUA_VERSION_NUM = 501
 const LUA_COPYRIGHT = "Copyright (C) 1994-2008 Lua.org, PUC-Rio"
 const LUA_AUTHORS = "R. Ierusalimschy, L. H. de Figueiredo & W. Celes"	
 
-
-
-
-// //
-// // ** $Id: lua.h,v 1.218.1.5 2008/08/06 13:30:12 roberto Exp $
-// // ** Lua - An Extensible Extension Language
-// // ** Lua.org, PUC-Rio, Brazil (http://www.lua.org)
-// // ** See Copyright Notice at the end of this file
-// // 
-
 // //using lua_Number = Double;
 // //using lua_Integer = System.Int32;
 
-// public class Lua {
 // 	public static final String LUA_VERSION = "Lua 5.1";
 // 	public static final String LUA_RELEASE = "Lua 5.1.4";
 // 	public static final int LUA_VERSION_NUM = 501;

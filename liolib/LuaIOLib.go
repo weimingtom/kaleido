@@ -1,14 +1,13 @@
+//
+// ** $Id: liolib.c,v 2.73.1.3 2008/01/18 17:47:43 roberto Exp $
+// ** Standard I/O (and system) library
+// ** See Copyright Notice in lua.h
+// 
 package LuaIOLib
 
-// //
-// // ** $Id: liolib.c,v 2.73.1.3 2008/01/18 17:47:43 roberto Exp $
-// // ** Standard I/O (and system) library
-// // ** See Copyright Notice in lua.h
-// // 
 // //using lua_Number = System.Double;
 // //using lua_Integer = System.Int32;
 
-// public class LuaIOLib {
 // 	public static class FilePtr {
 //         public StreamProxy file;
 // 	}	
@@ -643,6 +642,5 @@ package LuaIOLib
 // 		Lua.lua_pop(L, 1); // pop 'popen' 
 // 		return 1;
 // 	}
-// }
 
 

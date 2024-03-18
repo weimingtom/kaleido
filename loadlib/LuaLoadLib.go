@@ -1,17 +1,14 @@
+//
+// ** $Id: loadlib.c,v 1.52.1.3 2008/08/06 13:29:28 roberto Exp $
+// ** Dynamic library loader for Lua
+// ** See Copyright Notice in lua.h
+// **
+// ** This module contains an implementation of loadlib for Unix systems
+// ** that have dlfcn, an implementation for Darwin (Mac OS X), an
+// ** implementation for Windows, and a stub for other systems.
+// 
 package LuaLoadLib
 
-
-// //
-// // ** $Id: loadlib.c,v 1.52.1.3 2008/08/06 13:29:28 roberto Exp $
-// // ** Dynamic library loader for Lua
-// // ** See Copyright Notice in lua.h
-// // **
-// // ** This module contains an implementation of loadlib for Unix systems
-// // ** that have dlfcn, an implementation for Darwin (Mac OS X), an
-// // ** implementation for Windows, and a stub for other systems.
-// // 
-
-// public class LuaLoadLib {
 // 	// prefix for open functions in C libraries 
 // 	public static final String LUA_POF = "luaopen_";
 
@@ -734,4 +731,3 @@ package LuaLoadLib
 // 		Lua.lua_pop(L, 1);
 // 		return 1; // return 'package' table 
 // 	}
-// }

@@ -1,10 +1,8 @@
+// ** $Id: lauxlib.c,v 1.159.1.3 2008/01/21 13:20:51 roberto Exp $
+// ** Auxiliary functions for building Lua libraries
+// ** See Copyright Notice in lua.h
+//
 package LuaAuxLib
-
-
-// // ** $Id: lauxlib.c,v 1.159.1.3 2008/01/21 13:20:51 roberto Exp $
-// // ** Auxiliary functions for building Lua libraries
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //
 // // ** #define lauxlib_c
@@ -13,7 +11,6 @@ package LuaAuxLib
 // //using lua_Number = System.Double;
 // //using lua_Integer = System.Int32;
 
-// public class LuaAuxLib {
 // 	///#if LUA_COMPAT_GETN
 // //		public static int luaL_getn(lua_State L, int t);
 // //		public static void luaL_setn(lua_State L, int t, int n);
@@ -865,7 +862,7 @@ package LuaAuxLib
 // 			return getS(L, ud, sz); //out
 // 		}
 // 	}
-// }
+
 // //public delegate double/*Double*//*lua_Number*/ luaL_opt_delegate(lua_State L, int narg);
 // //public delegate int/*Int32*//*lua_Integer*/ luaL_opt_delegate_integer(lua_State L, int narg);
 

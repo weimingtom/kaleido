@@ -1,12 +1,10 @@
+//
+// ** $Id: ldblib.c,v 1.104.1.3 2008/01/21 13:11:21 roberto Exp $
+// ** Interface from Lua to its debug API
+// ** See Copyright Notice in lua.h
+// 
 package LuaDebugLib
 
-
-// //
-// // ** $Id: ldblib.c,v 1.104.1.3 2008/01/21 13:11:21 roberto Exp $
-// // ** Interface from Lua to its debug API
-// // ** See Copyright Notice in lua.h
-// // 
-// public class LuaDebugLib {
 // 	private static int db_getregistry(LuaState.lua_State L) {
 // 		LuaAPI.lua_pushvalue(L, Lua.LUA_REGISTRYINDEX);
 // 		return 1;
@@ -466,6 +464,3 @@ package LuaDebugLib
 // 		LuaAuxLib.luaL_register(L, CLib.CharPtr.toCharPtr(LuaLib.LUA_DBLIBNAME), dblib);
 // 		return 1;
 // 	}
-
-// }
-

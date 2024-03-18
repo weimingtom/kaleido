@@ -1,14 +1,12 @@
+//
+// ** $Id: lstring.c,v 2.8.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** String table (keeps all strings handled by Lua)
+// ** See Copyright Notice in lua.h
+// 
 package LuaString
-
-// //
-// // ** $Id: lstring.c,v 2.8.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** String table (keeps all strings handled by Lua)
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lu_byte = System.Byte;
 
-// public class LuaString {
 // 	public static int sizestring(LuaObject.TString s) {
 // 		return ((int)s.len + 1) * CLib.GetUnmanagedSize(new ClassType(ClassType.TYPE_CHAR)); //char
 // 	}
@@ -157,4 +155,3 @@ package LuaString
 // 		LuaState.G(L).mainthread.next = LuaState.obj2gco(u);
 // 		return u;
 // 	}
-// }

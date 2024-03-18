@@ -1,14 +1,12 @@
+//
+// ** $Id: llex.c,v 2.20.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Lexical Analyzer
+// ** See Copyright Notice in lua.h
+// 
+//using TValue = Lua.TValue;
+//using lua_Number = System.Double;
 package LuaLex
 
-// //
-// // ** $Id: llex.c,v 2.20.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Lexical Analyzer
-// // ** See Copyright Notice in lua.h
-// // 
-// //using TValue = Lua.TValue;
-// //using lua_Number = System.Double;
-
-// public class LuaLex {
 // 	public static final int FIRST_RESERVED = 257;
 
 // 	// maximum length of a reserved word 
@@ -620,4 +618,3 @@ package LuaLex
 // 		LuaLimits.lua_assert(ls.lookahead.token == (int)RESERVED.TK_EOS);
 // 		ls.lookahead.token = llex(ls, ls.lookahead.seminfo);
 // 	}
-// }

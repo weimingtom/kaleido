@@ -1,11 +1,9 @@
+//
+// ** $Id: lapi.c,v 2.55.1.5 2008/07/04 18:41:18 roberto Exp $
+// ** Lua API
+// ** See Copyright Notice in lua.h
+// 
 package LuaAPI
-
-
-// //
-// // ** $Id: lapi.c,v 2.55.1.5 2008/07/04 18:41:18 roberto Exp $
-// // ** Lua API
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lu_mem = System.UInt32;
 // //using TValue = Lua.TValue;
@@ -14,7 +12,6 @@ package LuaAPI
 // //using lua_Number = System.Double;
 // //using ptrdiff_t = System.Int32;
 
-// public class LuaAPI {
 // 	public static final String lua_ident = "$Lua: " + Lua.LUA_RELEASE + " " + Lua.LUA_COPYRIGHT + " $\n" + "$Authors: " + Lua.LUA_AUTHORS + " $\n" + "$URL: www.lua.org $\n";
 
 // 	public static void api_checknelems(LuaState.lua_State L, int n) {
@@ -1151,4 +1148,3 @@ package LuaAPI
 // 		LuaLimits.lua_unlock(L);
 // 		return name;
 // 	}
-// }

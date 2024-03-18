@@ -1,16 +1,15 @@
+//
+// ** $Id: lfunc.c,v 2.12.1.2 2007/12/28 14:58:43 roberto Exp $
+// ** Auxiliary functions to manipulate prototypes and closures
+// ** See Copyright Notice in lua.h
+// 
+
 package LuaFunc
 
-
-// //
-// // ** $Id: lfunc.c,v 2.12.1.2 2007/12/28 14:58:43 roberto Exp $
-// // ** Auxiliary functions to manipulate prototypes and closures
-// // ** See Copyright Notice in lua.h
-// // 
 // //using TValue = Lua.TValue;
 // //using StkId = TValue;
 // //using Instruction = System.UInt32;
 
-// public class LuaFunc {
 // 	public static int sizeCclosure(int n) {
 // 		return CLib.GetUnmanagedSize(new ClassType(ClassType.TYPE_CCLOSURE)) + CLib.GetUnmanagedSize(new ClassType(ClassType.TYPE_TVALUE)) * (n - 1); //typeof(CClosure)//typeof(TValue)
 // 	}
@@ -184,4 +183,3 @@ package LuaFunc
 // 		}
 // 		return null; // not found 
 // 	}
-// }

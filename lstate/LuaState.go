@@ -1,14 +1,13 @@
+//
+// ** $Id: lstate.c,v 2.36.1.2 2008/01/03 15:20:39 roberto Exp $
+// ** Global State
+// ** See Copyright Notice in lua.h
+// 
 package LuaState
 
 type Lua_State struct {
 	
 }
-
-// //
-// // ** $Id: lstate.c,v 2.36.1.2 2008/01/03 15:20:39 roberto Exp $
-// // ** Global State
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lu_byte = System.Byte;
 // //using lu_int32 = System.Int32;
@@ -18,7 +17,6 @@ type Lua_State struct {
 // //using ptrdiff_t = System.Int32;
 // //using Instruction = System.UInt32;
 
-// public class LuaState {
 // 	// table of globals 
 // 	public static LuaObject.TValue gt(lua_State L) {
 // 		return L.l_gt;
@@ -667,4 +665,3 @@ type Lua_State struct {
 // 		LuaConf.luai_userstateclose(L);
 // 		close_state(L);
 // 	}
-// }

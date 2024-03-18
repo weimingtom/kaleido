@@ -1,10 +1,9 @@
+//
+// ** $Id: lobject.c,v 2.22.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Some generic functions over Lua objects
+// ** See Copyright Notice in lua.h
+// 
 package LuaObject
-
-// //
-// // ** $Id: lobject.c,v 2.22.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Some generic functions over Lua objects
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using StkId = TValue;
@@ -13,7 +12,6 @@ package LuaObject
 // //using l_uacNumber = System.Double;
 // //using Instruction = System.UInt32;
 
-// public class LuaObject {
 // 	// tags for values visible from Lua 
 // 	public static final int LAST_TAG = Lua.LUA_TTHREAD;
 
@@ -1166,4 +1164,3 @@ package LuaObject
 // 			}
 // 		}
 // 	}
-// }

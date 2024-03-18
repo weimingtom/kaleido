@@ -1,10 +1,9 @@
+//
+// ** $Id: lvm.c,v 2.63.1.3 2007/12/28 15:32:23 roberto Exp $
+// ** Lua virtual machine
+// ** See Copyright Notice in lua.h
+// 
 package LuaVM
-
-// //
-// // ** $Id: lvm.c,v 2.63.1.3 2007/12/28 15:32:23 roberto Exp $
-// // ** Lua virtual machine
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using StkId = TValue;
@@ -13,7 +12,6 @@ package LuaVM
 // //using ptrdiff_t = System.Int32;
 // //using Instruction = System.UInt32;
 
-// public class LuaVM {
 // 	public static int tostring(LuaState.lua_State L, LuaObject.TValue o) { //StkId
 // 		return ((LuaObject.ttype(o) == Lua.LUA_TSTRING) || (luaV_tostring(L, o) != 0)) ? 1 : 0;
 // 	}
@@ -1128,5 +1126,3 @@ package LuaVM
 // 			}
 // 		} //end while
 // 	}
-
-// }

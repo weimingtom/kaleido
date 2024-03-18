@@ -1,10 +1,9 @@
+//
+// ** $Id: ldo.c,v 2.38.1.3 2008/01/18 22:31:22 roberto Exp $
+// ** Stack and Call structure of Lua
+// ** See Copyright Notice in lua.h
+// 
 package LuaDo
-
-// //
-// // ** $Id: ldo.c,v 2.38.1.3 2008/01/18 22:31:22 roberto Exp $
-// // ** Stack and Call structure of Lua
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lua_Integer = System.Int32;
 // //using ptrdiff_t = System.Int32;
@@ -12,7 +11,6 @@ package LuaDo
 // //using StkId = TValue;
 // //using lu_byte = System.Byte;
 
-// public class LuaDo {
 // 	public static void luaD_checkstack(LuaState.lua_State L, int n) {
 // 		if (LuaObject.TValue.minus(L.stack_last, L.top) <= n) {
 // 			luaD_growstack(L, n);
@@ -667,7 +665,7 @@ package LuaDo
 // 			LuaDo.f_parser(L, ud);
 // 		}
 // 	}
-// }
+
 // // type of protected functions, to be ran by `runprotected' 
 // //public delegate void Pfunc(lua_State L, object ud);
 // //public delegate void luai_jmpbuf(int/*Int32*//*lua_Integer*/ b);

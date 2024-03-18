@@ -1,16 +1,14 @@
+//
+// ** $Id: ldebug.c,v 2.29.1.6 2008/05/08 16:56:26 roberto Exp $
+// ** Debug Interface
+// ** See Copyright Notice in lua.h
+// 
 package LuaDebug
-
-// //
-// // ** $Id: ldebug.c,v 2.29.1.6 2008/05/08 16:56:26 roberto Exp $
-// // ** Debug Interface
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using StkId = TValue;
 // //using Instruction = System.UInt32;
 
-// public class LuaDebug {
 // 	public static int pcRel(LuaCode.InstructionPtr pc, LuaObject.Proto p) {
 // 		ClassType.Assert(pc.codes == p.code);
 // 		return pc.pc - 1;
@@ -771,4 +769,3 @@ package LuaDebug
 // 		addinfo(L, LuaObject.luaO_pushvfstring(L, fmt, argp));
 // 		luaG_errormsg(L);
 // 	}
-// }

@@ -1,3 +1,8 @@
+//
+// ** $Id: lua.c,v 1.160.1.2 2007/12/28 15:32:23 roberto Exp $
+// ** Lua stand-alone interpreter
+// ** See Copyright Notice in lua.h
+// 
 package main
 
 import (
@@ -23,14 +28,6 @@ func main() {
 	LuaInit.LuaL_openlibs(L)
 }
 
-
-// //
-// // ** $Id: lua.c,v 1.160.1.2 2007/12/28 15:32:23 roberto Exp $
-// // ** Lua stand-alone interpreter
-// // ** See Copyright Notice in lua.h
-// // 
-
-// public class LuaProgram {
 // 	///#define lua_c
 
 // 	///#include "lua.h"
@@ -490,7 +487,6 @@ func main() {
 // 		LuaState.lua_close(L);
 // 		return (status != 0) || (s.status != 0) ? CLib.EXIT_FAILURE : CLib.EXIT_SUCCESS;
 // 	}
-// }
 
 
 

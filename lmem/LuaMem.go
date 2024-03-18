@@ -1,12 +1,10 @@
+//
+// ** $Id: lmem.c,v 1.70.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Interface to Memory Manager
+// ** See Copyright Notice in lua.h
+// 
 package LuaMem
 
-// //
-// // ** $Id: lmem.c,v 1.70.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Interface to Memory Manager
-// // ** See Copyright Notice in lua.h
-// // 
-
-// public class LuaMem {
 // 	public static final String MEMERRMSG = "not enough memory";
 
 // 	//-------------------------------
@@ -884,4 +882,3 @@ package LuaMem
 
 // 	//static void AddTotalBytes(lua_State L, uint num_bytes) {G(L).totalbytes += num_bytes;}
 // 	//static void SubtractTotalBytes(lua_State L, uint num_bytes) {G(L).totalbytes -= num_bytes;}
-// }

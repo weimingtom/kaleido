@@ -1,10 +1,9 @@
+//
+// ** $Id: lundump.c,v 2.7.1.4 2008/04/04 19:51:41 roberto Exp $
+// ** load precompiled Lua chunks
+// ** See Copyright Notice in lua.h
+// 
 package LuaUndump
-
-// //
-// // ** $Id: lundump.c,v 2.7.1.4 2008/04/04 19:51:41 roberto Exp $
-// // ** load precompiled Lua chunks
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using lua_Number = System.Double;
@@ -12,7 +11,6 @@ package LuaUndump
 // //using StkId = TValue;
 // //using Instruction = System.UInt32;
 
-// public class LuaUndump {
 // 	// for header of binary files -- this is Lua 5.1 
 // 	public static final int LUAC_VERSION = 0x51;
 
@@ -286,4 +284,3 @@ package LuaUndump
 // 		//(h++)[0] = ((lua_Number)0.5 == 0) ? 0 : 1;		/* is lua_Number integral? */
 // 		h.set(0, (char)0); // always 0 on this build
 // 	}
-// }

@@ -1,17 +1,15 @@
+//
+// ** $Id: loslib.c,v 1.19.1.3 2008/01/18 16:38:18 roberto Exp $
+// ** Standard Operating System library
+// ** See Copyright Notice in lua.h
+// 
 package LuaOSLib
-
-// //
-// // ** $Id: loslib.c,v 1.19.1.3 2008/01/18 16:38:18 roberto Exp $
-// // ** Standard Operating System library
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using StkId = TValue;
 // //using lua_Integer = System.Int32;
 // //using lua_Number = System.Double;
 
-// public class LuaOSLib {
 // 	private static int os_pushresult(LuaState.lua_State L, int i, CLib.CharPtr filename) {
 // 		int en = CLib.errno(); // calls to Lua API may change this value 
 // 		if (i != 0) {
@@ -290,4 +288,3 @@ package LuaOSLib
 // 		LuaAuxLib.luaL_register(L, CLib.CharPtr.toCharPtr(LuaLib.LUA_OSLIBNAME), syslib);
 // 		return 1;
 // 	}
-// }

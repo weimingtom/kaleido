@@ -1,15 +1,12 @@
+//
+// ** $Id: luac.c,v 1.54 2006/06/02 17:37:11 lhf Exp $
+// ** Lua compiler (saves bytecodes to files; also list bytecodes)
+// ** See Copyright Notice in lua.h
+// 
 package LuaCProgram
-
-
-// //
-// // ** $Id: luac.c,v 1.54 2006/06/02 17:37:11 lhf Exp $
-// // ** Lua compiler (saves bytecodes to files; also list bytecodes)
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using Instruction = System.UInt32;
 
-// public class LuacProgram {
 // 	///#include <errno.h>
 // 	///#include <stdio.h>
 // 	///#include <stdlib.h>
@@ -255,4 +252,3 @@ package LuaCProgram
 // 			return pmain(L);
 // 		}
 // 	}
-// }

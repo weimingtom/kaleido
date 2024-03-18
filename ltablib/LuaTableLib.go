@@ -1,14 +1,12 @@
+//
+// ** $Id: ltablib.c,v 1.38.1.3 2008/02/14 16:46:58 roberto Exp $
+// ** Library for Table Manipulation
+// ** See Copyright Notice in lua.h
+// 
 package LuaTableLib
-
-// //
-// // ** $Id: ltablib.c,v 1.38.1.3 2008/02/14 16:46:58 roberto Exp $
-// // ** Library for Table Manipulation
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lua_Number = System.Double;
 
-// public class LuaTableLib {
 // 	private static int aux_getn(LuaState.lua_State L, int n) {
 // 		LuaAuxLib.luaL_checktype(L, n, Lua.LUA_TTABLE);
 // 		return LuaAuxLib.luaL_getn(L, n);
@@ -365,4 +363,3 @@ package LuaTableLib
 // 			}
 // 		}
 // 	}
-// }

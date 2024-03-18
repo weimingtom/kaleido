@@ -1,13 +1,12 @@
+
+//
+// ** $Id: ltm.c,v 2.8.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Tag methods
+// ** See Copyright Notice in lua.h
+// 
+//using TValue = Lua.TValue;
 package LuaTM
 
-// //
-// // ** $Id: ltm.c,v 2.8.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Tag methods
-// // ** See Copyright Notice in lua.h
-// // 
-// //using TValue = Lua.TValue;
-
-// public class LuaTM {
 // 	/*
 // 	 * WARNING: if you change the order of this enumeration,
 // 	 * grep "ORDER TM"
@@ -172,4 +171,4 @@ package LuaTM
 // 		}
 // 		return ((mt != null) ? LuaTable.luaH_getstr(mt, LuaState.G(L).tmname[event_.getValue()]) : LuaObject.luaO_nilobject);
 // 	}
-// }
+

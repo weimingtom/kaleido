@@ -1,17 +1,14 @@
+//
+// ** $Id: lmathlib.c,v 1.67.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Standard mathematical library
+// ** See Copyright Notice in lua.h
+// 
 package LuaMathLib
 
 const PI = 3.14159265358979323846
 
-
-// //
-// // ** $Id: lmathlib.c,v 1.67.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Standard mathematical library
-// // ** See Copyright Notice in lua.h
-// // 
-
 // //using lua_Number = System.Double;
 
-// public class LuaMathLib {
 // 	public static final double PI = 3.14159265358979323846;
 // 	public static final double RADIANS_PER_DEGREE = PI / 180.0;
 
@@ -358,4 +355,3 @@ const PI = 3.14159265358979323846
 // 		///#endif
 // 		return 1;
 // 	}
-// }

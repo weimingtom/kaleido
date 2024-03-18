@@ -1,10 +1,9 @@
+//
+// ** $Id: llimits.h,v 1.69.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Limits, basic types, and some other `installation-dependent' definitions
+// ** See Copyright Notice in lua.h
+// 
 package LuaLimits
-
-// //
-// // ** $Id: llimits.h,v 1.69.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Limits, basic types, and some other `installation-dependent' definitions
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //
 // // ** #define lua_assert
@@ -17,7 +16,6 @@ package LuaLimits
 // //using lua_Number = System.Double;
 // //using Instruction = System.UInt32;
 
-// public class LuaLimits {
 // 	//typedef LUAI_UINT32 lu_int32;
 
 // 	//typedef LUAI_UMEM lu_mem;
@@ -215,4 +213,3 @@ package LuaLimits
 // 	///#else
 // 	///#define condhardstacktests(x)	x
 // 	///#endif
-// }

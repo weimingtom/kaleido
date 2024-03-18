@@ -1,15 +1,12 @@
+//
+// ** $Id: lbaselib.c,v 1.191.1.6 2008/02/14 16:46:22 roberto Exp $
+// ** Basic library
+// ** See Copyright Notice in lua.h
+// 
 package LuaBaseLib
-
-
-// //
-// // ** $Id: lbaselib.c,v 1.191.1.6 2008/02/14 16:46:22 roberto Exp $
-// // ** Basic library
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lua_Number = System.Double;
 
-// public class LuaBaseLib {
 // //        
 // //		 ** If your system does not support `stdout', you can just remove this function.
 // //		 ** If you need, you can define your own `print' function, following this
@@ -793,4 +790,3 @@ package LuaBaseLib
 // 		LuaAuxLib.luaL_register(L, CLib.CharPtr.toCharPtr(LuaLib.LUA_COLIBNAME), co_funcs);
 // 		return 2;
 // 	}
-// }

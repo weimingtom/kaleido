@@ -1,15 +1,13 @@
+//
+// ** $Id: ldump.c,v 2.8.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** save precompiled Lua chunks
+// ** See Copyright Notice in lua.h
+// 
 package LuaDump
-
-// //
-// // ** $Id: ldump.c,v 2.8.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** save precompiled Lua chunks
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lua_Number = System.Double;
 // //using TValue = Lua.TValue;
 
-// public class LuaDump {
 //     public static class DumpState {
 //         public LuaState.lua_State L;
 //         public Lua.lua_Writer writer;
@@ -180,4 +178,3 @@ package LuaDump
 // 		DumpFunction(f, null, D);
 // 		return D.status;
 // 	}
-// }

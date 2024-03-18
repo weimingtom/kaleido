@@ -1,16 +1,15 @@
+//
+// ** $Id: lstrlib.c,v 1.132.1.4 2008/07/11 17:27:21 roberto Exp $
+// ** Standard library for string operations and pattern-matching
+// ** See Copyright Notice in lua.h
+// 
 package LuaStrLib
 
-// //
-// // ** $Id: lstrlib.c,v 1.132.1.4 2008/07/11 17:27:21 roberto Exp $
-// // ** Standard library for string operations and pattern-matching
-// // ** See Copyright Notice in lua.h
-// // 
 // //using ptrdiff_t = System.Int32;
 // //using lua_Integer = System.Int32;
 // //using LUA_INTFRM_T = System.Int64;
 // //using UNSIGNED_LUA_INTFRM_T = System.UInt64;
 
-// public class LuaStrLib {
 // 	public static int str_len(LuaState.lua_State L) {
 // 		int[] l = new int[1]; //uint
 // 		LuaAuxLib.luaL_checklstring(L, 1, l); //out
@@ -1246,4 +1245,3 @@ package LuaStrLib
 // 		createmetatable(L);
 // 		return 1;
 // 	}
-// }

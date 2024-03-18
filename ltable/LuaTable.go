@@ -1,16 +1,14 @@
+//
+// ** $Id: ltable.c,v 2.32.1.2 2007/12/28 15:32:23 roberto Exp $
+// ** Lua tables (hash)
+// ** See Copyright Notice in lua.h
+// 
 package LuaTable
-
-// //
-// // ** $Id: ltable.c,v 2.32.1.2 2007/12/28 15:32:23 roberto Exp $
-// // ** Lua tables (hash)
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using StkId = TValue;
 // //using lua_Number = System.Double;
 
-// public class LuaTable {
 // //        
 // //		 ** Implementation of tables (aka arrays, objects, or hash tables).
 // //		 ** Tables keep its elements in two parts: an array part and a hash part.
@@ -670,4 +668,3 @@ package LuaTable
 // 	//int luaH_isdummy (Node *n) { return n == dummynode; }
 
 // 	///#endif
-// }

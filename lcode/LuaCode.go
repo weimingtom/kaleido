@@ -1,17 +1,14 @@
+//
+// ** $Id: lcode.c,v 2.25.1.3 2007/12/28 15:32:23 roberto Exp $
+// ** Code generator for Lua
+// ** See Copyright Notice in lua.h
+// 
 package LuaCode
-
-
-// //
-// // ** $Id: lcode.c,v 2.25.1.3 2007/12/28 15:32:23 roberto Exp $
-// // ** Code generator for Lua
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using TValue = Lua.TValue;
 // //using lua_Number = System.Double;
 // //using Instruction = System.UInt32;
 
-// public class LuaCode {
 // 	public static class InstructionPtr {
 // 		public long[]/*UInt32[]*//*Instruction[]*/ codes;
 // 		public int pc;
@@ -1103,4 +1100,3 @@ package LuaCode
 // 		}
 // 		fs.freereg = base_ + 1; // free registers with list values 
 // 	}
-// }

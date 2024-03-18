@@ -1,6 +1,5 @@
 package proxy
 
-// public class StreamProxy {
 // 	private final static int TYPE_FILE = 0;
 // 	private final static int TYPE_STDOUT = 1;
 // 	private final static int TYPE_STDIN = 2;
@@ -238,5 +237,3 @@ package proxy
 // 		System.err.print(str);
 // 		System.err.flush();
 // 	}
-// }
-

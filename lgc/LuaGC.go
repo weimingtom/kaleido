@@ -1,10 +1,9 @@
+//
+// ** $Id: lgc.c,v 2.38.1.1 2007/12/27 13:02:25 roberto Exp $
+// ** Garbage Collector
+// ** See Copyright Notice in lua.h
+// 
 package LuaGC
-
-// //
-// // ** $Id: lgc.c,v 2.38.1.1 2007/12/27 13:02:25 roberto Exp $
-// // ** Garbage Collector
-// // ** See Copyright Notice in lua.h
-// // 
 
 // //using lu_int32 = System.UInt32;
 // //using l_mem = System.Int32;
@@ -14,7 +13,6 @@ package LuaGC
 // //using lu_byte = System.Byte;
 // //using Instruction = System.UInt32;
 
-// public class LuaGC {
 // //        
 // //		 ** Possible states of the Garbage Collector
 // //		 
@@ -949,4 +947,3 @@ package LuaGC
 // 			}
 // 		}
 // 	}
-// }

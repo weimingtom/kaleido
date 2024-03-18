@@ -1,14 +1,14 @@
+//
+// ** $Id: print.c,v 1.55a 2006/05/31 13:30:05 lhf Exp $
+// ** print bytecodes
+// ** See Copyright Notice in lua.h
+// 
 package LuaPrint
 
-// //
-// // ** $Id: print.c,v 1.55a 2006/05/31 13:30:05 lhf Exp $
-// // ** print bytecodes
-// // ** See Copyright Notice in lua.h
-// // 
 // //using TValue = Lua.TValue;
 // //using Instruction = System.UInt32;
 
-// public class LuaPrint {
+
 // 	public static void luaU_print(LuaObject.Proto f, int full) {
 // 		PrintFunction(f, full);
 // 	}
@@ -293,4 +293,3 @@ package LuaPrint
 // 			PrintFunction(f.p[i], full);
 // 		}
 // 	}
-// }
