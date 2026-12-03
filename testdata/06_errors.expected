@@ -1,0 +1,12 @@
+true	2
+err-string	false	string	true	true
+err-table	false	table	42
+err-index	false	true
+ok4	false	nil
+xpcall	false	true	true
+false	assert failed
+true	true	fine
+false	lvl
+3	b	c
+identity	false	true
+nested	true	false	true

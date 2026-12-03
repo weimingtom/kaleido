@@ -1,4 +1,4 @@
-@set path=c:\go\bin;%path%
+@set path=D:\Program Files\Go;%path%
 @set gopath=%CD%
 @echo ========================================
 @echo =====execute : build.bat

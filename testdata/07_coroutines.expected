@@ -1,0 +1,14 @@
+status	suspended
+start	1	2
+res1	true	3
+status	suspended
+resumed	10
+res2	true	20
+again	20
+res3	true	done
+status	dead
+res4	false	cannot resume dead coroutine
+wrap	2	3
+got	1
+got	2
+got	3

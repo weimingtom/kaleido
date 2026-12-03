@@ -1,0 +1,12 @@
+file
+written-by-io.write
+line1
+line2
+42
+nil
+line1
+line2
+42
+
+lines	3
+io ok

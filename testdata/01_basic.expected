@@ -1,0 +1,8 @@
+hello	1	2.5	true	nil
+13	7	30	1	100
+false	true	false	false	true	true
+-10	false	3	10	dflt	false
+3.5	1	2	1024
+sum	5050
+squares	385
+n	0

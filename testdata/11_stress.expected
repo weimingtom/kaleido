@@ -1,0 +1,8 @@
+alloc	200010000
+big	5000	5000
+concat	200
+deep	190
+strtab	1	2000
+hashsum	4501500
+closures	2	200
+ok

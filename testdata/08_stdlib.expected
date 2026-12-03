@@ -1,0 +1,23 @@
+3	3	4
+5	1
+4	256
+1.7976931348623157e+308	true
+1
+3	0.7000000000000002
+number	string	boolean	nil	table	function
+42	16	3.5	nil
+42	3.5	true	nil
+true
+number
+true
+true
+true
+ostime	true
+osdatetab	2020	6	15	13	45	30
+osdatefmt	2020-06-15 13:45:30
+osdateutc	1970-01-01 00:00:00
+osdifftime	true
+nil	1	10
+true	5	2
+1	2	3
+true

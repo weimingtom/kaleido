@@ -1,0 +1,8 @@
+add	5
+counter	1	2	3
+varg	3	1	2	3
+mr	1	2	3
+fact	3628800
+fib	6765
+tail	500500
+map	2	4	6

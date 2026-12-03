@@ -1,4 +1,4 @@
 @del /Q /S *.exe
-@go build -o lua.exe kaleido/standalone
+@go build -o lua.exe ./cmd/lua
 @lua.exe
-::go run kaleido/standalone
+::go run cmd/lua/main.go

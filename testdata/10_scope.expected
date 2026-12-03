@@ -1,0 +1,10 @@
+inner	2
+outer	1
+swap	2	1
+loop	1	2	3
+upvalue	42
+concat	a1b2.5c
+step	10,7,4,1
+pairs	6
+shadow	l1	g
+pass	3	3	7	8	9
